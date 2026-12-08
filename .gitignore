@@ -1,0 +1,50 @@
+# === Klipper / Moonraker / Printer Data ===
+# Автоматические и ручные бэкапы конфигураций
+config_backups/
+*.bak
+*.backup
+*.bkp
+.*.bkp
+printer-*.cfg
+
+# Секреты и конфиденциальные данные
+telegram.conf
+*.env
+.env
+secrets.yaml
+moonraker.secrets
+
+# Логи, базы данных и тяжёлые файлы печати
+*.log
+*.log.*
+*.db
+*.db-journal
+*.mdb
+*.lmdb
+*.gcode
+*.gco
+*.g
+timelapse/
+gcodes/
+
+# === Python (расширения Klipper и скрипты) ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# === Документы и временные файлы ОС / редакторов ===
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
